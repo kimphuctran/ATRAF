@@ -2,7 +2,7 @@
 
 ATRAF detects unusual windows in univariate and multivariate time series. A dense autoencoder compresses each window. A Transformer or Transformer–Fourier model then reconstructs hidden tokens from the remaining latent sequence.
 
-Use [ATRAF.ipynb](ATRAF.ipynb) or the command line below. Both run the shared [Python implementation](atraf/) on CPU or CUDA. The dataset-specific notebooks and files under [result/](result/) are historical experiments. They use a different evaluation protocol and may require private paths. The [original main notebook](https://github.com/telagment/ATRAF/blob/c3bee496fd0566c9b31ac81c3a72bd47cc27acc7/ATRAF.ipynb) remains available.
+Use [ATRAF.ipynb](ATRAF.ipynb) or the command line below. Both run the shared [Python implementation](atraf/) on CPU or CUDA. This release consolidates the older dataset-specific notebooks into a single implementation. Historical experiment outputs are no longer part of the working tree; outputs from new runs are written to `runs/`.
 
 ## Run an experiment
 
